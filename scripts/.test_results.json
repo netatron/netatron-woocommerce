@@ -1,0 +1,417 @@
+[
+  {
+    "name": "Wooden Table",
+    "success": true,
+    "product_id": "95",
+    "product": {
+      "id": "95",
+      "sku": "",
+      "name": "Wooden Table",
+      "slug": "",
+      "description": "Beautiful handcrafted wooden table",
+      "short_description": "",
+      "price": 499.0,
+      "sale_price": null,
+      "stock_status": "instock",
+      "stock_quantity": null,
+      "manage_stock": false,
+      "categories": [
+        "Uncategorized"
+      ],
+      "category_ids": [
+        15
+      ],
+      "tags": [],
+      "images": [],
+      "status": "draft",
+      "featured": false,
+      "created_at": "2026-02-01T21:29:34",
+      "updated_at": "2026-02-01T21:29:34",
+      "raw_data": {
+        "id": 95,
+        "name": "Wooden Table",
+        "slug": "",
+        "permalink": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/?post_type=product&p=95",
+        "date_created": "2026-02-01T21:29:34",
+        "date_created_gmt": "2026-02-01T21:29:34",
+        "date_modified": "2026-02-01T21:29:34",
+        "date_modified_gmt": "2026-02-01T21:29:34",
+        "type": "simple",
+        "status": "draft",
+        "featured": false,
+        "catalog_visibility": "visible",
+        "description": "Beautiful handcrafted wooden table",
+        "short_description": "",
+        "sku": "",
+        "price": "499.0",
+        "regular_price": "499.0",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "purchasable": true,
+        "total_sales": 0,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "external_url": "",
+        "button_text": "",
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": false,
+        "stock_quantity": null,
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "sold_individually": false,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_required": true,
+        "shipping_taxable": true,
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "reviews_allowed": true,
+        "average_rating": "0",
+        "rating_count": 0,
+        "upsell_ids": [],
+        "cross_sell_ids": [],
+        "parent_id": 0,
+        "purchase_note": "",
+        "categories": [
+          {
+            "id": 15,
+            "name": "Uncategorized",
+            "slug": "uncategorized"
+          }
+        ],
+        "tags": [],
+        "images": [],
+        "attributes": [],
+        "default_attributes": [],
+        "variations": [],
+        "grouped_products": [],
+        "menu_order": 0,
+        "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>499.00</bdi></span>",
+        "related_ids": [],
+        "meta_data": [],
+        "stock_status": "instock",
+        "has_options": false,
+        "post_password": "",
+        "global_unique_id": "",
+        "permalink_template": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/product/%pagename%",
+        "generated_slug": "wooden-table",
+        "brands": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products/95",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "Office Chair",
+    "success": true,
+    "product_id": "96",
+    "product": {
+      "id": "96",
+      "sku": "",
+      "name": "Office Chair",
+      "slug": "office-chair",
+      "description": "",
+      "short_description": "",
+      "price": 299.99,
+      "sale_price": null,
+      "stock_status": "instock",
+      "stock_quantity": null,
+      "manage_stock": false,
+      "categories": [
+        "Uncategorized"
+      ],
+      "category_ids": [
+        15
+      ],
+      "tags": [],
+      "images": [],
+      "status": "publish",
+      "featured": false,
+      "created_at": "2026-02-01T21:29:39",
+      "updated_at": "2026-02-01T21:29:39",
+      "raw_data": {
+        "id": 96,
+        "name": "Office Chair",
+        "slug": "office-chair",
+        "permalink": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/product/office-chair",
+        "date_created": "2026-02-01T21:29:39",
+        "date_created_gmt": "2026-02-01T21:29:39",
+        "date_modified": "2026-02-01T21:29:39",
+        "date_modified_gmt": "2026-02-01T21:29:39",
+        "type": "simple",
+        "status": "publish",
+        "featured": false,
+        "catalog_visibility": "visible",
+        "description": "",
+        "short_description": "",
+        "sku": "",
+        "price": "299.99",
+        "regular_price": "299.99",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "purchasable": true,
+        "total_sales": 0,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "external_url": "",
+        "button_text": "",
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": false,
+        "stock_quantity": null,
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "sold_individually": false,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_required": true,
+        "shipping_taxable": true,
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "reviews_allowed": true,
+        "average_rating": "0",
+        "rating_count": 0,
+        "upsell_ids": [],
+        "cross_sell_ids": [],
+        "parent_id": 0,
+        "purchase_note": "",
+        "categories": [
+          {
+            "id": 15,
+            "name": "Uncategorized",
+            "slug": "uncategorized"
+          }
+        ],
+        "tags": [],
+        "images": [],
+        "attributes": [],
+        "default_attributes": [],
+        "variations": [],
+        "grouped_products": [],
+        "menu_order": 0,
+        "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>299.99</bdi></span>",
+        "related_ids": [],
+        "meta_data": [],
+        "stock_status": "instock",
+        "has_options": false,
+        "post_password": "",
+        "global_unique_id": "",
+        "permalink_template": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/product/%pagename%",
+        "generated_slug": "office-chair",
+        "brands": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products/96",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "Laptop Stand",
+    "success": true,
+    "product_id": "97",
+    "product": {
+      "id": "97",
+      "sku": "",
+      "name": "Laptop Stand",
+      "slug": "",
+      "description": "featured product",
+      "short_description": "",
+      "price": 89.5,
+      "sale_price": null,
+      "stock_status": "instock",
+      "stock_quantity": null,
+      "manage_stock": false,
+      "categories": [
+        "Uncategorized"
+      ],
+      "category_ids": [
+        15
+      ],
+      "tags": [
+        "Electronics"
+      ],
+      "images": [],
+      "status": "draft",
+      "featured": false,
+      "created_at": "2026-02-01T21:29:45",
+      "updated_at": "2026-02-01T21:29:45",
+      "raw_data": {
+        "id": 97,
+        "name": "Laptop Stand",
+        "slug": "",
+        "permalink": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/?post_type=product&p=97",
+        "date_created": "2026-02-01T21:29:45",
+        "date_created_gmt": "2026-02-01T21:29:45",
+        "date_modified": "2026-02-01T21:29:45",
+        "date_modified_gmt": "2026-02-01T21:29:45",
+        "type": "simple",
+        "status": "draft",
+        "featured": false,
+        "catalog_visibility": "visible",
+        "description": "featured product",
+        "short_description": "",
+        "sku": "",
+        "price": "89.5",
+        "regular_price": "89.5",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "purchasable": true,
+        "total_sales": 0,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "external_url": "",
+        "button_text": "",
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": false,
+        "stock_quantity": null,
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "sold_individually": false,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_required": true,
+        "shipping_taxable": true,
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "reviews_allowed": true,
+        "average_rating": "0",
+        "rating_count": 0,
+        "upsell_ids": [],
+        "cross_sell_ids": [],
+        "parent_id": 0,
+        "purchase_note": "",
+        "categories": [
+          {
+            "id": 15,
+            "name": "Uncategorized",
+            "slug": "uncategorized"
+          }
+        ],
+        "tags": [
+          {
+            "id": 32,
+            "name": "Electronics",
+            "slug": "electronics"
+          }
+        ],
+        "images": [],
+        "attributes": [],
+        "default_attributes": [],
+        "variations": [],
+        "grouped_products": [],
+        "menu_order": 0,
+        "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>89.50</bdi></span>",
+        "related_ids": [
+          96
+        ],
+        "meta_data": [],
+        "stock_status": "instock",
+        "has_options": false,
+        "post_password": "",
+        "global_unique_id": "",
+        "permalink_template": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/product/%pagename%",
+        "generated_slug": "laptop-stand",
+        "brands": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products/97",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://us1.wpdemo.org/site/tmp-site-1769975050-0877-qrz5q2pnfp29l/wp-json/wc/v3/products"
+            }
+          ]
+        }
+      }
+    }
+  }
+]
